@@ -1,0 +1,645 @@
+      /* Preloader 
+	https://ihatetomatoes.net/create-custom-preloading-screen/
+*/
+/* ==========================================================================
+    Preloader   Author's custom styles
+   ========================================================================== */
+   #loader-wrapper {
+    position: fixed;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    z-index: 2000; 
+}
+#loader { 
+    display: block; 
+    position: relative; 
+    left: 50%; 
+    top: 50%; 
+    width: 150px; 
+    height: 150px; 
+    margin: -75px 0 0 -75px; 
+    border-radius: 50%; 
+    border: 3px solid transparent; 
+    border-top-color: #155472; /* Chrome, Opera 15+, Safari 5+ */
+    animation: spin 2s linear infinite; /* Chrome, Firefox 16+, IE 10+, Opera */ 
+    z-index: 2001; 
+}
+   #loader:before { 
+    content: ""; 
+    position: absolute; 
+    top: 5px; 
+    left: 5px; 
+    right: 5px; 
+    bottom: 5px; 
+    border-radius: 50%; 
+    border: 3px solid transparent;
+    border-top-color: black; /* Chrome, Opera 15+, Safari 5+ */
+    animation: spin 2s linear infinite; /* Chrome, Firefox 16+, IE 10+, Opera */ 
+}
+
+#loader:after { 
+    content: ""; 
+    position: absolute; 
+    top: 15px; 
+    left: 15px; 
+    right: 15px; 
+    bottom: 15px; 
+    border-radius: 50%; 
+    border: 3px solid transparent;
+    border-top-color: #D87151; /* Chrome, Opera 15+, Safari 5+ */ 
+    animation: spin 2.5s linear infinite; /* Chrome, Firefox 16+, IE 10+, Opera */ 
+}
+
+@keyframes spin {
+	0%   {  /* Chrome, Opera 15+, Safari 3.1+ */  /* IE 9 */
+		transform: rotate(0deg);  /* Firefox 16+, IE 10+, Opera */
+	}
+	100% {  /* Chrome, Opera 15+, Safari 3.1+ */  /* IE 9 */
+		transform: rotate(360deg);  /* Firefox 16+, IE 10+, Opera */
+	}
+}
+
+#loader-wrapper .loader-section { 
+    position: fixed; 
+    top: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(255, 255, 255, 0.73); 
+    z-index: 2000;  /* Chrome, Opera 15+, Safari 3.1+ */  /* IE 9 */ 
+    transform: translate(0);  /* Firefox 16+, IE 10+, Opera */
+}
+
+#loader-wrapper .loader-section.section-left {
+     left: 0; 
+}
+
+#loader-wrapper .loader-section.section-right {
+     right: 0; 
+}
+
+/* Loaded */
+
+.loaded #loader {
+	opacity: 0;  
+	transition: all 2.3s ease-out;
+}
+.loaded #loader-wrapper {
+	/* visibility: hidden;  Chrome, Opera 15+, Safari 3.1+  IE 9 */
+	transform: translateX(-100%);  /* Firefox 16+, IE 10+, Opera */  
+    transform: translateY(-100%);  /* Firefox 16+, IE 10+, Opera */ 
+	transition: all 0.8s 2s ease-out;
+}
+/* JavaScript Turned Off */
+.no-js #loader-wrapper { display: none; }
+/*============ Preloader ends ==================================*/
+
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: #d6d6d5;
+    
+}
+
+.navbar {
+    position: relative;
+    top:1px;
+    margin:0;
+    margin-top: 20px;
+    background-color: #155472;
+    float: none;
+}
+
+.nav_logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 25px;
+    background-attachment: fixed;
+}
+
+
+/* start head body */
+.head_body {
+    width: auto;
+    height: 400px;
+    margin-top: 5%;
+    /* margin-bottom: 50%; */
+    color: white;
+}
+
+.img_head {
+    width: 500px;
+    height: 300px;
+    justify-items: center;    /* left: -10%; */
+    right: 5%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px gray;
+}
+
+
+.btn {
+    width: 150px;
+    height: 50px;
+}
+
+@media(max-width:768px) {
+
+    .img_head {
+        width: 350px;
+        height: 150px;
+        left: 5%;
+    }
+    .head-text {
+        margin: 20px;
+    }
+
+    .items {
+        margin-top: 30px;
+    }
+  }
+
+  @media(max-width:490px) {
+
+    .img_head {
+        width: 450px;
+        height: 250px;
+        right: 10%;
+    }
+    .head-text {
+        margin: 20px;
+    }
+
+    .items {
+        margin-top: 30px;
+    }
+  }
+
+
+  @media(max-width:992px) {
+    .head_body {
+        /* z-index: 1; */
+        /* position: absolute; */
+        /* width: 250px; */
+        margin-bottom: 30%;
+      }
+  
+      .img_head {
+          width: 500px;
+          height: 300px;
+          left: 5%;
+      }
+      .head-text {
+          margin: 30px;
+      }
+
+  }
+/* end head body */
+
+
+/* start main Category */
+
+.main_category {
+    margin-bottom:10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #ddd;
+}
+
+.card img {
+    height: 250px;
+}
+
+/* end main Category */
+
+/* start carosal */
+
+.carosal {
+    width: auto;
+    height: 250px;
+    padding: 20px;
+    background-color: #ddd;
+}
+
+
+
+
+
+/* start carosal */
+
+/* start about_us */
+
+.about_us {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    color: white;
+    line-height: 1.5;
+    
+  
+}
+
+.panel .panel-default {
+   
+   padding: 10px; 
+}
+
+.panel-heading {
+    font-size: 20px;
+    color: #155472;
+}
+
+.panel-group {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 5px;
+}
+
+.panel-group:hover {
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px gray;
+    transition: 2s;
+}
+.panel-title a {
+    padding: 3px;
+    color: gray;
+    font-size: 20px;
+    font-weight: 300;
+    border-bottom: 1px solid #ddd;
+}
+.panel-title a:hover {
+    padding: 5px;
+    color: #D87151;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 1s;  
+    border-bottom: 2px solid #ddd; 
+    box-shadow: 0px 5px 10px #ddd; 
+}
+.panel-body {
+    margin-top: 10px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+
+
+/* end about_us */
+
+
+/* start contact */
+
+.contact {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+
+.contact .txt {
+    color: black;
+}
+
+.contact .inp1_contact {
+    margin-top: 10px;
+}
+
+.inp1_contact:hover {
+    box-shadow: 1px 1px 5px gray;
+    transition: .3s ;
+}
+
+.contact .inp2_contact {
+    margin-top: 10px;
+    width: 250px;
+}
+
+.inp2_contact:hover {
+    box-shadow: 1px 1px 5px gray;
+    transition: .3s ;
+}
+
+.contact .btn_cotact {
+    margin-top: 20px;
+    width: 120px;
+    height: 50px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* end contact */
+
+/*  Start status  */
+
+.status {
+    height: 350px;
+    padding: 20px;
+    background-color: #ddd;
+    text-align: center;
+    background-image: url('../image/img-20.jpg');
+    background-attachment:fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+}
+
+.status .feature-box {
+    margin-top: 5%;
+}
+
+.status .feature-box:hover {
+    margin-top: 5%;
+    background-color: rgba(52, 52, 52, 0.6);
+    border-radius: 25px;
+    padding: 10px;
+    transition: 2s;
+    
+}
+
+.status .feature-box .status_img {
+    width: 100px;
+    height: 100px;
+    box-shadow: 1px 1px #ddd;
+    border-radius: 20%;
+
+}
+/*  end status*/
+
+
+/* start footer */
+
+.footer {
+    margin-top: 10px;
+    width: auto;
+    height: 250px;
+    padding-top: 20px;
+    
+    background-color: #155472;
+    color: white;
+}
+.text-footer {
+    color: black;
+    font-weight: 300;
+}
+
+.links_footer {
+    padding: 5px;
+    font-size: 22px;
+    color:  white; 
+    text-shadow: 0px 2px 15px black;
+}
+
+
+
+.links_footer:hover {
+    text-decoration: none;
+    color: #D87151;
+    /* font-weight: bold; */
+    transition: .4s ;
+    
+    
+}
+
+.footer .back-to-top {
+    margin-top: 30px;
+}
+.footer .back-to-top a {
+    text-align: center;
+    background-color: #D87151;
+    display: block;
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+    box-shadow: 0px 1px 10px gray;
+    padding: 10px ;
+    color: #fff;
+    font-size: 24px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: .2s;
+   
+
+  }
+
+  .footer .back-to-top a:hover {
+      background-color: #D87151;
+      box-shadow: 0px 2px 15px black;
+      color: white;
+  }
+  
+  /* .footer .back-to-top i {
+   
+    font-size: 36px;
+  } */
+
+
+/*
+--------------------
+     home page
+--------------------
+*/
+/* start home page */
+
+.header {
+    margin-top: 40px;
+}
+
+.ul_header li {
+    list-style: none;
+    display: inline-block;
+}
+
+.links_header {
+    padding: 5px;
+    font-size: 22px;
+    color: #D87151;
+}
+
+.links_header:hover {
+    text-decoration: none;
+    color: #155472;
+    font-weight: bold;
+    transition: .4s ;
+    
+}
+
+.input_search {
+    width: 150px;
+}
+
+.input_search:hover {
+    box-shadow: 1px 1px 5px gray;
+    transition: .3s ;
+}
+
+.btn_search {
+    width: 120px;
+    height: 40px;
+    margin-left: 10px;
+    border-radius: 5px;
+    background-color: #155472;
+    color: white;
+}
+
+.btn_search:hover {
+    background-color: #D87151;
+    color: white;
+    box-shadow: 1px 1px 5px gray;
+    transition: .3s ;
+}
+
+/* items body */
+
+.items_search {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    height: auto;
+
+}
+
+.items {
+    height: 400px auto;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.span_title {
+    font-size: 20px;
+    color: #155472;
+}
+
+.span_see_more {
+    color: gray;
+    font-size: 20px;
+}
+
+.span_see_more:hover {
+    padding: 5px;   
+    color: gray;
+    font-size: 20px;
+    text-decoration: none;
+    box-shadow: 1px 1px 5px gray;
+    border-radius: 10px;
+}
+
+.card {
+    margin-top: 20px;
+}
+
+/*
+---------------------------------
+     product information 
+---------------------------------
+*/
+/* start information product */
+
+.head_body .footer_information {
+    padding: 15px;
+}
+
+
+/*
+---------------------------------
+            cart 
+---------------------------------
+*/
+/* start table cart  */
+
+.table_cart {
+    padding: auto;
+}
+
+.table {
+    border-radius: 10px;
+
+}
+
+select.selection1 {
+    width: 200px;
+
+}
+
+select.selection2 {
+    width: 200px;
+    margin-left: -50%;
+}
+
+
+
+
+/*
+---------------------------------
+            orders 
+---------------------------------
+*/
+/* start table orders  */
+
+.table_orders {
+    margin-top: 50px;
+}
+
+.btn_operation {
+    margin-right: 10px;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+
+/*
+---------------------------------
+        user profile 
+---------------------------------
+*/
+/* start user profile  */
+
+.user_profile {
+    margin-top: 2%;
+}
+
+.pic_name {
+    display: inline-block;
+}
+
+img.pic_profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 22px;
+    box-shadow: 1px 1px 10px gray;
+}
+
+
+.information {
+    margin-top: 5%;
+    padding: 10px;
+    border-left: 2px solid gray;
+}
+
+.h_profile {
+    color: #D87151;
+
+}
+
+
+/* style chart */
+
+.all_chart {
+    height: 400px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.all_chart p.p_chart {
+    font-size: 32px;
+}
+
+
+.all_chart span.span_chart {
+    color: gray;
+    font-size: 18px;
+    font-weight: 300;
+    font-family: arial;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,34 @@
+.Login_form {
+    padding: 5%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    width: 500px;
+    height: 500px;
+    background-color: #155472;
+    border-radius: 10px;
+}
+.h_login {
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+.input_form  {
+    margin-top: 5%;
+    width: 50px;
+    height: 70px; 
+}
+
+.input_form:hover {
+    padding: 5px;
+    box-shadow: 1px 1px 5px gray;
+    transition: .3s ;
+}
+
+.p_login {
+    margin-top: 30px;
+    margin-left: -10%;
+    color: white;
+}
+
+.btn {
+    margin-top: 30px;
+}

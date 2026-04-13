@@ -1,0 +1,32 @@
+
+.register_form {
+    margin-top: 20px;
+}
+
+.input_register {
+    margin-top: 3%;
+}
+.input_register:hover {
+    box-shadow: 1px 1px 5px gray;
+    transition: .3s ;
+}
+
+.h_register {
+    color: #D87151;
+    text-align: center;
+}
+
+.input_check {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.input_check:hover {
+    box-shadow: 1px 1px 5px gray;
+    transition: .3s ;
+}
+
+.agree_check {
+    margin-top: 10px;
+}
